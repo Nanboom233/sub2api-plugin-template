@@ -14,7 +14,7 @@ python3 scripts/build.py
 未设置 `UPSTREAM_TAG` 时，脚本使用上游最新正式 Release 的 tag。如需构建指定版本，设置 `UPSTREAM_TAG`：
 
 ```sh
-UPSTREAM_TAG=v0.2.20 python3 scripts/build.py
+UPSTREAM_TAG=v0.2.25 python3 scripts/build.py
 ```
 
 该命令自动下载上游源码、应用补丁、运行测试，并生成：
@@ -54,7 +54,7 @@ package service
 
 ## CI and Installation
 
-推送、pull request 和手动运行都会触发 [`.github/workflows/build.yml`](.github/workflows/build.yml)。
+pull request 和手动运行会触发 [`.github/workflows/build.yml`](.github/workflows/build.yml)。推送不会触发构建。
 
 成功的运行直接提供各平台的服务器程序和安装器，用法见 [Sub2API-Plugins](https://github.com/Nanboom233/Sub2API-Plugins#installation)。
 
